@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layla — the front desk</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" data-i18n="mark">Layla</span><span class="sub" data-i18n="sub">Front desk · 6 rooms</span></div>
+  <span class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" class="on">EN</button><button type="button" data-lang="ar">العربية</button></span>
+  <div class="dates">
+    <label><span data-i18n="from">From</span> <input id="cin" type="date" value="2026-02-01"></label>
+    <label><span data-i18n="to">To</span> <input id="cout" type="date" value="2026-02-04"></label>
+  </div>
+</header>
+
+<main>
+  <section class="rooms">
+    <h2 data-i18n="rooms_h">Rooms for those nights</h2>
+    <div class="grid" id="rooms"></div>
+  </section>
+
+  <aside class="race">
+    <h2 data-i18n="race_h">The double-booking test</h2>
+    <p class="lead" data-i18n="lead">30 guests try to book the same room at the same instant. The old way checks the room first and writes the booking after.</p>
+    <button id="run" data-i18n="run">Run the test</button>
+    <div class="out" id="out"></div>
+    <p class="note" id="note"></p>
+    <h2 class="bh" data-i18n="last_h">Latest bookings</h2>
+    <ul id="list" class="blist"><li class="empty" data-i18n="no_bookings">No bookings yet</li></ul>
+  </aside>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
