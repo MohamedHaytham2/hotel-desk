@@ -1,0 +1,19 @@
+{
+  "threads": 30,
+  "stay": [
+    "2026-02-01",
+    "2026-02-04"
+  ],
+  "work_ms": 2,
+  "naive_accepted": 24,
+  "naive_rejected": 6,
+  "naive_double_nights": 3,
+  "naive_wall_ms": 1143.9,
+  "safe_accepted": 1,
+  "safe_rejected": 29,
+  "safe_errors": 0,
+  "safe_double_nights": 0,
+  "safe_wall_ms": 2035.6,
+  "nights_per_stay": 3,
+  "naive_extra_guests": 23
+}
